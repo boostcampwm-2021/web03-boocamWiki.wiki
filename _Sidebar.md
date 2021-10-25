@@ -1,4 +1,11 @@
-## 안녕하세요
+###  안녕하세요
 
-[HOME]()  
-[NAVER](www.naver.com)  
+- [HOME]()  
+- [NAVER](www.naver.com)  
+
+***
+
+### Team 💁🏻‍♀️💁🏻💁🏻‍♂️
+
+- [팀 그라운드룰]()   
+- [컨벤션]()   
