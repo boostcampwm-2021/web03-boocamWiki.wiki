@@ -13,3 +13,8 @@
 ### 데일리 스크럼 ✔
 
 - [10.26 TUE](https://angry-biology-55c.notion.site/Day-2-49509708eff04d7a9f2b7fb4665aa10a) 
+
+
+### SCRUM 🦄
+
+- [에픽](https://angry-biology-55c.notion.site/b70dbba6313f4918b5160b67d40dfdbc)
