@@ -3,10 +3,13 @@
 - [HOME](https://github.com/boostcampwm-2021/web03-/wiki)  
 - [NAVER](www.naver.com)  
 
-***
-
 ### Team 💁🏻‍♀️💁🏻💁🏻‍♂️
 
 - [팀 그라운드룰](https://angry-biology-55c.notion.site/abda68c5872c450f8903319cec1332b6)   
 - [컨벤션](https://angry-biology-55c.notion.site/400eafd76f99417290d9458424faf098)   
 - [WBS](https://docs.google.com/spreadsheets/d/14jd9if0431Ih4VC7_v_LaDh-YgCqnmm6TNrp20yRdKQ/edit#gid=2055918983)  
+
+
+### 데일리 스크럼 
+
+- [DAY02 10.26](https://angry-biology-55c.notion.site/Day-2-49509708eff04d7a9f2b7fb4665aa10a) 
