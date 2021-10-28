@@ -24,4 +24,4 @@
 
 ### 회의록 💫
 
-- [10.28 파서](https://angry-biology-55c.notion.site/21-10-28-0815df88737c45708c9525c1fced013a) 
+- [10.28](https://angry-biology-55c.notion.site/21-10-28-0815df88737c45708c9525c1fced013a) 
