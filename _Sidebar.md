@@ -1,7 +1,7 @@
 ###  안녕하세요
 
 - [HOME](https://github.com/boostcampwm-2021/web03-/wiki)  
-- [NAVER](www.naver.com)  
+- [Figma](https://www.figma.com/file/ViFwoe5JSjijrbdXxHTH0T/Untitled?node-id=0%3A1)      
 
 ### Team 💁🏻‍♀️💁🏻💁🏻‍♂️
 
