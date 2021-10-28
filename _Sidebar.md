@@ -1,7 +1,7 @@
 ###  안녕하세요
 
 - [HOME](https://github.com/boostcampwm-2021/web03-/wiki)  
-- [Figma](https://www.figma.com/file/ViFwoe5JSjijrbdXxHTH0T/Untitled?node-id=0%3A1)      
+- <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white"/>     
 
 ### Team 💁🏻‍♀️💁🏻💁🏻‍♂️
 
