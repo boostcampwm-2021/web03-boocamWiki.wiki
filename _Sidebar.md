@@ -14,6 +14,7 @@
 
 - [10.26 TUE](https://angry-biology-55c.notion.site/Day-2-49509708eff04d7a9f2b7fb4665aa10a) 
 - [10.27 WED](https://angry-biology-55c.notion.site/Day-3-de506d0fceb74de0949b7ea14f8a74f1)
+- [10.28 THU](https://angry-biology-55c.notion.site/Day-4-1d3a2154abae40e7a124fae78469b4b6)
 
 
 ### SCRUM 🦄
