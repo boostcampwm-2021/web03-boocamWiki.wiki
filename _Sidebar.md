@@ -20,3 +20,8 @@
 ### SCRUM 🦄
 
 - [에픽](https://angry-biology-55c.notion.site/b70dbba6313f4918b5160b67d40dfdbc)
+
+
+### 회의록 💫
+
+- [10.28](https://angry-biology-55c.notion.site/21-10-28-0815df88737c45708c9525c1fced013a) 
