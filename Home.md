@@ -1,5 +1,4 @@
-## 위키에 오신 것을 환영합니다.👋🏻
-> Description
+## 부캠 위키 Wiki에 오신 것을 환영합니다.👋🏻
 
 [설문조사하러가기](https://forms.gle/mYXXAFPVVh9QDDcM8)
 
