@@ -10,6 +10,11 @@
 - [WBS](https://docs.google.com/spreadsheets/d/14jd9if0431Ih4VC7_v_LaDh-YgCqnmm6TNrp20yRdKQ/edit#gid=2055918983)
 
 
+### Sprint
+
+- [2주차 스프린트](https://github.com/boostcampwm-2021/web03-boocamWiki/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
+
+
 ### 데일리 스크럼 ✔
 
 <details>
