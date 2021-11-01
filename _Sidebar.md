@@ -24,6 +24,7 @@
 
 <details>
   <summary>2주차</summary>
+
    - [11.01 MON](https://angry-biology-55c.notion.site/Day-6-2363b4b285274b5e90b12622183a5c8a)
 </details>
 
