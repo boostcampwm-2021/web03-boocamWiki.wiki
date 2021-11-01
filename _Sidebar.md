@@ -5,8 +5,8 @@
 
 ### Team 💁🏻‍♀️💁🏻💁🏻‍♂️
 
-- [팀 그라운드룰](https://angry-biology-55c.notion.site/abda68c5872c450f8903319cec1332b6)   
-- [컨벤션](https://angry-biology-55c.notion.site/400eafd76f99417290d9458424faf098)   
+- [팀 그라운드룰](https://kimsuky.notion.site/1300a254e69d464b8998406807799ac4)   
+- [컨벤션](https://kimsuky.notion.site/c0dd99c7f70f450ab24d2701673c7739)   
 - [WBS](https://docs.google.com/spreadsheets/d/14jd9if0431Ih4VC7_v_LaDh-YgCqnmm6TNrp20yRdKQ/edit#gid=2055918983)
 
 
@@ -24,22 +24,22 @@
 <details>
   <summary>1주차</summary>
 
-  - [10.26 TUE](https://angry-biology-55c.notion.site/Day-2-49509708eff04d7a9f2b7fb4665aa10a)   
-  - [10.27 WED](https://angry-biology-55c.notion.site/Day-3-de506d0fceb74de0949b7ea14f8a74f1)  
-  - [10.28 THU](https://angry-biology-55c.notion.site/Day-4-1d3a2154abae40e7a124fae78469b4b6)  
-  - [10.29 FRI](https://angry-biology-55c.notion.site/Day-5-78e12c28dc83462e83fb0e9f55393492)     
+  - [10.26 TUE](https://kimsuky.notion.site/Day-2-228baa9e618f4eed87bee84521f74b53)   
+  - [10.27 WED](https://kimsuky.notion.site/Day-3-98dc98623578448f8fb78cacc989939a)  
+  - [10.28 THU](https://kimsuky.notion.site/Day-4-e0385f8d74a144ecb729a38295cbb8f6)  
+  - [10.29 FRI](https://kimsuky.notion.site/Day-5-6159aa1e501b4332b6f8cc7435bef8ef)     
 </details>
 
 
 <details>
   <summary>2주차</summary>
 
-   - [11.01 MON](https://angry-biology-55c.notion.site/Day-6-2363b4b285274b5e90b12622183a5c8a)
+   - [11.01 MON](https://kimsuky.notion.site/Day-6-c80d38ed638645e38c97109df73c429e)
 </details>
 
 ### SCRUM 🦄
 
-- [에픽](https://angry-biology-55c.notion.site/b70dbba6313f4918b5160b67d40dfdbc)
+- [에픽](https://kimsuky.notion.site/0a7bfba2debf4110b7d0cafdc366a2ed)
 
 
 ### 회의록 💫
@@ -47,6 +47,7 @@
 <details>
   <summary>1주차</summary>
 
-  - [10.28](https://angry-biology-55c.notion.site/21-10-28-0815df88737c45708c9525c1fced013a) 
-  - [10.29](https://angry-biology-55c.notion.site/21-10-29-f577f8a067dc42b4ad8af6c348df8843)
+  - [10.28](https://kimsuky.notion.site/21-10-28-c1b5edd4a2cd4b5a9d759e561eb426d7) 
+  - [10.29](https://kimsuky.notion.site/21-10-29-d029d42e8e6b469593a9bd063a75cf97)
+  - [10.30](https://kimsuky.notion.site/21-10-30-a9e0e4610af642db85e75b43d2017c2e)
 </details>
