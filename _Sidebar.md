@@ -11,12 +11,12 @@
 
 
 ### 데일리 스크럼 ✔
-### 1주차 
+**1주차**   
 - [10.26 TUE](https://angry-biology-55c.notion.site/Day-2-49509708eff04d7a9f2b7fb4665aa10a) 
 - [10.27 WED](https://angry-biology-55c.notion.site/Day-3-de506d0fceb74de0949b7ea14f8a74f1)
 - [10.28 THU](https://angry-biology-55c.notion.site/Day-4-1d3a2154abae40e7a124fae78469b4b6)
 - [10.29 FRI](https://angry-biology-55c.notion.site/Day-5-78e12c28dc83462e83fb0e9f55393492)
-### 2주차
+**2주차**  
 - [11.01 MON](https://angry-biology-55c.notion.site/Day-6-2363b4b285274b5e90b12622183a5c8a)
 
 
