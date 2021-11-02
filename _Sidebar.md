@@ -52,3 +52,10 @@
   - [10.29](https://kimsuky.notion.site/21-10-29-d029d42e8e6b469593a9bd063a75cf97)
   - [10.30](https://kimsuky.notion.site/21-10-30-a9e0e4610af642db85e75b43d2017c2e)
 </details>
+
+<details>
+  <summary>2주차</summary>
+
+  - [11.01](https://kimsuky.notion.site/21-11-01-995eff85425840bfb160b8252df3a8b7) 
+  - [11.02](https://kimsuky.notion.site/21-11-02-929705e68725488d8c84123b16933a09)
+</details>
