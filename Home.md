@@ -12,6 +12,11 @@
 ## 프로젝트 
 
 
+## ERD
+
+![ERD 1차](https://user-images.githubusercontent.com/66904178/139813909-237775f0-0e6f-4a35-9518-613155542511.PNG)
+
+
 ## 팀 그라운드 룰
 
 ![image](https://user-images.githubusercontent.com/18030634/139003208-13e74e9b-e67a-4251-8be2-1d68877808c6.png)
