@@ -8,7 +8,7 @@
 - [팀 그라운드룰](https://kimsuky.notion.site/1300a254e69d464b8998406807799ac4)   
 - [컨벤션](https://kimsuky.notion.site/c0dd99c7f70f450ab24d2701673c7739)   
 - [WBS](https://docs.google.com/spreadsheets/d/14jd9if0431Ih4VC7_v_LaDh-YgCqnmm6TNrp20yRdKQ/edit#gid=2055918983)
-
+- [API 명세](https://www.notion.so/kimsuky/API-e0493ab856524895ac440a526813cd73)
 
 ### Sprint
 
