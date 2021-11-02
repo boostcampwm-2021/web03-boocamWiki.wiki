@@ -35,6 +35,7 @@
   <summary>2주차</summary>
 
    - [11.01 MON](https://kimsuky.notion.site/Day-6-c80d38ed638645e38c97109df73c429e)
+   - [11.02 TUE](https://kimsuky.notion.site/Day-7-1c45f45a812f44fd9e6d98c89af433e9)
 </details>
 
 ### SCRUM 🦄
