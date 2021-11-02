@@ -12,6 +12,6 @@
 ## 프로젝트 
 
 
-## 👨‍✈️ 팀 그라운드 룰 📜
+## 팀 그라운드 룰
 
 ![image](https://user-images.githubusercontent.com/18030634/139003208-13e74e9b-e67a-4251-8be2-1d68877808c6.png)
