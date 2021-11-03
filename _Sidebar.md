@@ -36,6 +36,7 @@
 
    - [11.01 MON](https://kimsuky.notion.site/Day-6-c80d38ed638645e38c97109df73c429e)
    - [11.02 TUE](https://kimsuky.notion.site/Day-7-1c45f45a812f44fd9e6d98c89af433e9)
+   - [11.03 WED](https://kimsuky.notion.site/Day8-b7b3f9efa9b543e598001a00d65947d7)
 </details>
 
 ### SCRUM 🦄
@@ -58,5 +59,4 @@
 
   - [11.01](https://kimsuky.notion.site/21-11-01-995eff85425840bfb160b8252df3a8b7) 
   - [11.02](https://kimsuky.notion.site/21-11-02-929705e68725488d8c84123b16933a09)
-  - [11.03](https://kimsuky.notion.site/Day8-b7b3f9efa9b543e598001a00d65947d7)
 </details>
