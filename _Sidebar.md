@@ -20,7 +20,7 @@
 
 ### 스터디
 
-- [11.09 보안/Docker/nGram/Width&Height](https://kimsuky.notion.site/21-11-09-2dc18cb3a4a14e60ac10be7ed2224988)
+- [11.09 보안/Docker/NGram/Width&Height](https://kimsuky.notion.site/21-11-09-2dc18cb3a4a14e60ac10be7ed2224988)
 
 ### 데일리 스크럼 ✔
 
