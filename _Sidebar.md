@@ -40,6 +40,13 @@
    - [11.04 THU](https://kimsuky.notion.site/Day-9-7e85c2d9806a44a686baf4a2dfd27e4e)
 </details>
 
+
+<details>
+  <summary>3주차</summary>
+
+   - [11.09 TUE](https://kimsuky.notion.site/Day-12-5394bcfac91e42abb34e85c48690c979)
+</details>
+
 ### SCRUM 🦄
 
 - [에픽](https://kimsuky.notion.site/0a7bfba2debf4110b7d0cafdc366a2ed)
