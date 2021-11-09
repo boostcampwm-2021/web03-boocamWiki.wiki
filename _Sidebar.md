@@ -18,6 +18,9 @@
 ### Git Message
 - [git 메시지](https://github.com/boostcampwm-2021/web03-boocamWiki/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80)
 
+### 스터디
+
+- [11.09 보안/Docker/nGram/Width&Height](https://kimsuky.notion.site/21-11-09-2dc18cb3a4a14e60ac10be7ed2224988)
 
 ### 데일리 스크럼 ✔
 
