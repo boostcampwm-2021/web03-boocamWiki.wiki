@@ -48,6 +48,7 @@
   <summary>3주차</summary>
 
    - [11.09 TUE](https://kimsuky.notion.site/Day-12-5394bcfac91e42abb34e85c48690c979)
+   - [11.10 WED](https://kimsuky.notion.site/Day-13-1cbb6b3329a2486ba38619efc43ae1f0)
 </details>
 
 ### SCRUM 🦄
