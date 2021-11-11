@@ -49,6 +49,7 @@
 
    - [11.09 TUE](https://kimsuky.notion.site/Day-12-5394bcfac91e42abb34e85c48690c979)
    - [11.10 WED](https://kimsuky.notion.site/Day-13-1cbb6b3329a2486ba38619efc43ae1f0)
+   - [11.11 THU](https://kimsuky.notion.site/Day-14-b7d8bb5571714b19b6a9712581a97ac5)
 </details>
 
 ### SCRUM 🦄
