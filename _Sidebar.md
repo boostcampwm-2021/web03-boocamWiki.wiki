@@ -59,7 +59,7 @@
 
    - [11.15 MON](https://www.notion.so/kimsuky/Day-15-c6d240c4bc3c45088c6a99b638b79f5c)
    - [11.16 TUE](https://www.notion.so/kimsuky/Day-16-b5f3d7f2b858441e8e4a3094731b1df3)
-   - [11.17 WED]()
+   - [11.17 WED](https://kimsuky.notion.site/Day-17-bba57f212f584f76beb2eebc19ed2b8e)
    - [11.18 THU]()
 
 </details>
