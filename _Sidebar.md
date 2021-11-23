@@ -65,6 +65,13 @@
 
 </details>
 
+<details>
+  <summary>5주차</summary>
+
+   - [11.23 MON](https://kimsuky.notion.site/Day-23-838cc6c219994113a51c4b3a06ec8d54)
+
+</details>
+
 ### SCRUM 🦄
 
 - [에픽](https://kimsuky.notion.site/0a7bfba2debf4110b7d0cafdc366a2ed)
