@@ -69,6 +69,8 @@
   <summary>5주차</summary>
 
    - [11.23 TUE](https://kimsuky.notion.site/Day-23-838cc6c219994113a51c4b3a06ec8d54)
+   - [11.24 WED](https://kimsuky.notion.site/Day-24-33f81db3e032404e8126c9a30810bd98)
+   - [11.25 THU](https://kimsuky.notion.site/Day-25-854f16eac920468cb917c5a8f81ac3df)
 
 </details>
 
