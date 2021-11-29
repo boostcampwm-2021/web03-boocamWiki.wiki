@@ -1,4 +1,4 @@
-###  안녕하세요
+###  안녕하세요 부캠위키입니다.
 
 - [HOME](https://github.com/boostcampwm-2021/web03-/wiki)  
 - [Figma](https://www.figma.com/file/ViFwoe5JSjijrbdXxHTH0T/Untitled?node-id=0%3A1)
