@@ -14,7 +14,7 @@
 
 ## ERD
 
-![ERD 1차](https://user-images.githubusercontent.com/66904178/139813909-237775f0-0e6f-4a35-9518-613155542511.PNG)
+![ERD 20211128](https://user-images.githubusercontent.com/18030634/143823163-1d532d5d-a989-475f-b3fb-c9db92a2b01d.png)
 
 
 ## 팀 그라운드 룰
