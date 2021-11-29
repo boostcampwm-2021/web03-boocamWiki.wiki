@@ -1,5 +1,3 @@
-# ERD
-
 ![ERD 20211128](https://user-images.githubusercontent.com/18030634/143823163-1d532d5d-a989-475f-b3fb-c9db92a2b01d.png)
 
 * user : 사용자  
