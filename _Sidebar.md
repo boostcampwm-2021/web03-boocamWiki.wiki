@@ -24,8 +24,8 @@
 
 ### 스터디
 
-- [11.09 보안/Docker/NGram/Width&Height](https://kimsuky.notion.site/21-11-09-2dc18cb3a4a14e60ac10be7ed2224988)
-- [11.16 nginx+SSL적용기/SQL Injection/useMemo,useCallback과 성능/docker,useReducer,hookapi](https://kimsuky.notion.site/20-11-16-73b330f084f443319149897dad1999cb)
+- [11.09](https://kimsuky.notion.site/21-11-09-2dc18cb3a4a14e60ac10be7ed2224988)
+- [11.16](https://kimsuky.notion.site/20-11-16-73b330f084f443319149897dad1999cb)
 
 ### 데일리 스크럼 ✔
 
