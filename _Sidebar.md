@@ -80,6 +80,7 @@
   <summary>6주차</summary>
 
    - [11.30 TUE](https://kimsuky.notion.site/Day-30-856e3a338a0148fc855d32cdd8e42995)
+   - [12.01 WED](https://kimsuky.notion.site/Day-31-e6732c8f99c84b958875fb6b58e957e2)
 
 </details>
 
