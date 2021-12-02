@@ -104,12 +104,19 @@
 
   - [11.01](https://kimsuky.notion.site/21-11-01-995eff85425840bfb160b8252df3a8b7) 
   - [11.02](https://kimsuky.notion.site/21-11-02-929705e68725488d8c84123b16933a09)
+  - [11.03](https://kimsuky.notion.site/21-11-03-3a1fd4ad491d4aa2a9022bb5e3c4c8e9)
+  - [11.04](https://kimsuky.notion.site/1104-55b7647b0e8e4a7290b8860e34f60f30)
+  - [11.05](https://kimsuky.notion.site/21-11-05-095b253a545044cbb521ca9d27036c09)
 </details>
 
 
 <details>
   <summary>3주차</summary>
 
+  - [11.08](https://kimsuky.notion.site/21-11-08-f735056103794c34be9042357c82b312)
+  - [11.09](https://kimsuky.notion.site/21-11-09-8e76a06b459b4f4e9ccacaa8516606e2)
+  - [11.11](https://kimsuky.notion.site/21-11-11-1eddcd0400c34cb3b27676bbb64fa344)
+  - [11.12](https://kimsuky.notion.site/11-12-PR-dafb19acb746422a84f43f06382ae0cf)
 
 </details>
 
@@ -117,11 +124,22 @@
 <details>
   <summary>4주차</summary>
 
-
+  - [11.15](https://kimsuky.notion.site/11-15-929ee9b4e7a2495da81332d16c6787dd)
+  - [11.16](https://kimsuky.notion.site/21-11-16-7b58dec239a6405cbb4d5a389027dd81)
+  - [11.17(서버)](https://kimsuky.notion.site/11-17-c5ba263c52a448efbdbce1040a25ca4a) 
+  - [11.17(사진)](https://kimsuky.notion.site/11-17-23facc5667034c648e11fe04399a42a5)
+  - [11.18](https://kimsuky.notion.site/11-18-a40ea2fadedd490093bb1b715e39ea58)
+  - [11.19](https://kimsuky.notion.site/11-19-a8db7dc085a4434e84007904286746b3)
 </details>
 
 
 <details>
   <summary>5주차</summary>
+  
+  - [11.26](https://kimsuky.notion.site/11-26-13604b39c673433cbdf3028541477749)
+</details>
+
+<details>
+  <summary>6주차</summary>
 
 </details>
