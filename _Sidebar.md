@@ -10,6 +10,7 @@
 - [컨벤션](https://kimsuky.notion.site/c0dd99c7f70f450ab24d2701673c7739)   
 - [WBS](https://docs.google.com/spreadsheets/d/14jd9if0431Ih4VC7_v_LaDh-YgCqnmm6TNrp20yRdKQ/edit#gid=2055918983)
 - [API 명세](https://www.notion.so/kimsuky/API-e0493ab856524895ac440a526813cd73)
+- [정기 기술공유](https://github.com/boostcampwm-2021/web03-boocamWiki/wiki/%EC%A0%95%EA%B8%B0-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
 
 ### Sprint
 
